@@ -204,7 +204,7 @@
         "text_BQ7zG6": {
           "type": "text",
           "settings": {
-            "text": "<p>Need help? Contact our <a href=\"/pages/contact\" title=\"Contact\">client service</a></p>"
+            "text": "<p>Need help? Check out our <a href=\"/pages/faq\" title=\"FAQ\">FAQ&nbsp;</a></p><p>Still have questions? Feel free to contact our <a href=\"/pages/contact\" title=\"Contact\">client service</a></p>"
           }
         }
       },
