@@ -215,7 +215,7 @@
         "richtext_JHE66M": {
           "type": "richtext",
           "settings": {
-            "content": "<h2>BLACK FRIDAY FAVORITES</h2>"
+            "content": "<h2>WINTER FAVORITES</h2>"
           }
         },
         "richtext_WiULpq": {
@@ -256,8 +256,8 @@
         "allow_transparent_header": false,
         "enable_parallax": false,
         "image_size": "md",
-        "image": "shopify://shop_images/Frame_73.png",
-        "mobile_image": "shopify://shop_images/Frame_73.png",
+        "image": "shopify://shop_images/hf_20260911_075018_501dc950-80a7-45ee-95e0-109c1f661851.png",
+        "mobile_image": "shopify://shop_images/hf_20260911_075018_501dc950-80a7-45ee-95e0-109c1f661851.png",
         "mobile_text_position": "place-self-end-center text-center",
         "desktop_text_position": "sm:place-self-end-center sm:text-center",
         "text_color": "#ffffff",
